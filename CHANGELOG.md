@@ -19,7 +19,7 @@ All notable changes to **dsh-edex-astro-ui**.
   "ASTRO WORKSPACE" title-bar frame over the original UI.
 - Animated preview (`preview.gif`) and static screenshot in the README.
 
-### Notes
-- npm packages staged at `0.1.0`: `@danielng23/dsh-edex-astro-ui` +
-  `dsh-astro-client-ui-edex` + `dsh-astro-client-ui-theme-terminal` +
-  `dsh-astro-host-system-metrics`.
+### Published
+- npm `@danielng23/dsh-edex-astro-ui@0.1.0` (+ `dsh-astro-client-ui-edex@0.1.0`,
+  `dsh-astro-client-ui-theme-terminal@0.1.0`, `dsh-astro-host-system-metrics@0.1.0`);
+  GitHub `ph4310822/dsh-edex-astro-ui`, 10+ commits on main.
