@@ -1,72 +1,84 @@
-# dsh-edex-ui
+# dsh-edex-astro-ui
 
-**DeepSeek Harness eDEX-UI shell plugin** — a terminal-inspired by https://github.com/GitSquared/edex-ui overlay for the
-DSH web GUI. Adds a classic eDEX-UI layout: system telemetry left bar, world-map
-right bar, filesystem browser, and a terminal-styled composer input — all wrapped
-around the original UI.
+**DeepSeek Harness eDEX-UI shell plugin — ASTRO theme** — a terminal-inspired
+eDEX-UI overlay for the DSH web GUI, themed after the holographic star-map
+mission-control HUD: deep space navy surfaces with an electric-blue `#58afc6`
+accent, chamfered corner-bracket card frames with a subtle glow, and a rotating
+Earth orbit sweep.
 
-![dsh-edex-ui screenshot](packages/bundle/assets/screenshot.png)
+![theme preview](preview.gif)
+
+![dsh-edex-astro-ui screenshot](screenshot.png)
 
 ## Features
 
-- **Left bar** — system overview panel: CPU, memory, swap, processes, platform
-  info, and thermal/power state, with per-core CPU sparklines
-- **Right bar** — network status + encom-globe world view with endpoint markers
-  and spline links, plus a dual up/down traffic chart with grid
-- **Top panel** — an empty full-width strip overlaying the shell's top edge
-  above every layer (ready for future chrome)
-- **Bottom panel** — one strip hosting three swappable widgets, each wrapped in
-  the same title/border chrome:
-  - **DIR** — filesystem browser as a terminal-style LIST (icon + name +
-    DIR/FILE), the same width as the left bar, with storage bar
-  - **PREVIEW** — file preview / editor pane (text, code, images), spanning
-    the center region
-  - **TERMINAL** — a real host shell: commands execute through the
-    `systemMetrics.runCommand` Remote (`sh -c`, 30s timeout), with client-side
-    `cd`/`clear`/`help`/`pwd`, ↑/↓ history, and a prompt that follows the
-    filesystem browser until you run your first command
-- **Terminal-styled composer** — flattened input capsule, green block caret, and
-  a `~/<workspace>` path prompt at the left edge of the input area
-- **Workspace-follow** — the dir panel and prompt track the active conversation's
-  workspace; switching sessions navigates both the filesystem browser and the
-  prompt
-- **Green-on-black skin** — token overrides recolour the entire original UI to
-  terminal green, without touching the user's theme preference
+- **Left bar** — system overview: clock/specs, CPU/memory readouts, and
+  **PLANET CARDS** (Earth/Moon/Mars/Rhea status cards with live CPU readings)
+- **Right bar** — network status, the featured **EARTH** widget (a glowing
+  hemisphere with lat/lon grid, orbit arcs, connection nodes, and a rotating
+  orbit sweep — the reference's world-view equivalent), and an **ORBIT MAP**
+  dual-orbit chart
+- **Bottom panel** — filesystem browser, file preview/editor, and a real host
+  terminal, sharing the same corner-bracket card chrome
+- **Terminal-styled composer** — flattened input capsule, electric-blue block
+  caret, and a `~/<workspace>` path prompt at the left edge of the input area
+- **Workspace-follow** — the dir panel and prompt track the active
+  conversation's workspace
+- **ASTRO skin** — token overrides recolour the entire original UI:
+  electric-blue accent, `#16222d` panel surface, chamfered corner-bracket
+  borders with subtle `#58afc6` glow
+
+## Theme
+
+| Token | Value |
+|---|---|
+| Accent | `#58afc6` |
+| Background | `#0b1015` |
+| Panel surface | `#16222d` |
+| Border | `#2e6f8a` |
+| Text | `#d7eaf2` |
+| Success | `#63d67a` |
+| Warn | `#d6a34e` |
+| Error | `#d96b6b` |
+
+Border language: thin electric-blue corner brackets at each card's corners
+(partial segments, not closed rectangles), 0px radius, subtle glow.
 
 ## Installation
 
-The plugin is published to npm as `@danielng23/dsh-edex-ui`. From the harness
-checkout:
+The plugin is published to npm as `@danielng23/dsh-edex-astro-ui`. From the
+harness checkout:
 
 ```sh
-pnpm dsh plugin --profile web add @danielng23/dsh-edex-ui
-pnpm dsh web   # serves the eDEX shell over the default GUI
+pnpm dsh plugin --profile web add @danielng23/dsh-edex-astro-ui
+pnpm dsh web   # serves the ASTRO-themed shell over the default GUI
 ```
 
 To run the local checkout instead of the npm release (for development), add
-the bundle with a `file:` path — its `file:` dependency specs link the local
-sub-packages:
+the bundle with a `file:` path:
 
 ```sh
-pnpm dsh plugin --profile web add file:/path/to/dsh-edex-ui/packages/bundle
+pnpm dsh plugin --profile web add file:/path/to/dsh-edex-astro-ui/packages/bundle
 ```
 
-See [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md) for the three-instance port
-layout (3080 baseline / 3081 npm / 3083 local), the build, and the iteration
-workflow.
+See [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md) for the full build, install,
+and iteration workflow, and [WIDGETS.md](WIDGETS.md) for the shell-bar widget
+architecture. The palette and border-language mapping is documented in
+[THEME.md](THEME.md), the reference analysis in `analysis.json` / `analysis.md`,
+and the project history in [CHANGELOG.md](CHANGELOG.md).
 
 ## Development
 
-See [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md) for the full build, install,
-and iteration workflow. The widget architecture for the shell bars is
-documented in [WIDGETS.md](WIDGETS.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the project layout, widget contract,
+and the checks to run before a PR. `scripts/verify-theme.mjs` sanity-checks the
+CSS palette against `analysis.json`.
 
 ## Packages
 
 | Package | Host/Client | Description |
 |---|---|---|
 | `packages/bundle` | — | Installable bundle (`cordis.patch.yml`) |
-| `packages/ui-edex` | client | The eDEX shell frame and all panels |
+| `packages/ui-edex` | client | The eDEX shell frame and all panels (ASTRO theme) |
 | `packages/ui-theme-terminal` | client | Appearance → Terminal theme row |
 | `packages/host/system-metrics` | host | System telemetry RPC + file read/write + `runCommand` shell execution |
 

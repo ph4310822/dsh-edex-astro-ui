@@ -46,7 +46,7 @@ Each bar file declares its composition as a typed array:
 const LEFT_WIDGETS: LeftWidgetSlot[] = [
   { id: 'info', Component: InfoWidget },
   { id: 'cpu', title: 'CPU', Component: CpuWidget },
-  { id: 'processes', title: 'PROCESSES', fill: true, Component: ProcessWidget },
+  { id: 'processes', title: 'PLANET CARDS', fill: true, Component: PlanetCardsWidget },
 ]
 ```
 
@@ -55,8 +55,8 @@ const LEFT_WIDGETS: LeftWidgetSlot[] = [
 ```ts
 const RIGHT_WIDGETS: RightWidgetSlot[] = [
   { id: 'network-status', title: 'NETWORK STATUS', Component: NetworkStatusWidget },
-  { id: 'globe', title: 'WORLD VIEW', compact: true, Component: GlobeWidget },
-  { id: 'traffic', title: 'TRAFFIC', fill: true, Component: TrafficWidget },
+  { id: 'globe', title: 'EARTH', Component: EarthWidget },
+  { id: 'traffic', title: 'ORBIT MAP', fill: true, Component: OrbitMapWidget },
 ]
 ```
 
@@ -92,15 +92,15 @@ packages/ui-edex/src/client/
 │   └── widgets/
 │       ├── InfoWidget.tsx + .module.css
 │       ├── CpuWidget.tsx  + .module.css
-│       └── ProcessWidget.tsx + .module.css
+│       └── PlanetCardsWidget.tsx + .module.css  # (replaces ProcessWidget)
 │
 ├── right-bar/
 │   ├── RightBar.tsx                  # Registry + render loop
 │   ├── RightBar.module.css           # .panel only
 │   └── widgets/
 │       ├── NetworkStatusWidget.tsx + .module.css
-│       ├── GlobeWidget.tsx  + .module.css
-│       └── TrafficWidget.tsx + .module.css
+│       ├── EarthWidget.tsx  + .module.css  # featured (replaces GlobeWidget)
+│       └── OrbitMapWidget.tsx + .module.css  # (replaces TrafficWidget)
 │
 └── bottom-panel/
     ├── BottomBar.tsx                 # Registry + render loop (horizontal row)
