@@ -1,0 +1,80 @@
+/* EARTH widget (replaces WORLD VIEW globe): glowing Earth hemisphere with
+   grid, orbit arcs, and connection nodes. */
+
+.pane {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  min-height: 130px;
+}
+
+.disc {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+}
+
+.halo {
+  fill: color-mix(in srgb, var(--edex-green) 10%, transparent);
+  stroke: var(--edex-green);
+  stroke-width: 0.8;
+  opacity: 0.5;
+  filter: drop-shadow(0 0 6px var(--edex-green));
+}
+
+.hemi {
+  fill: color-mix(in srgb, var(--edex-green) 12%, transparent);
+  stroke: var(--edex-green);
+  stroke-width: 0.8;
+  opacity: 0.9;
+}
+
+.grid {
+  fill: none;
+  stroke: var(--edex-green);
+  stroke-width: 0.4;
+  opacity: 0.4;
+}
+
+.orbit {
+  fill: none;
+  stroke: var(--edex-green);
+  stroke-width: 0.6;
+  opacity: 0.6;
+  stroke-dasharray: 3 2;
+}
+
+.link {
+  stroke: var(--edex-green);
+  stroke-width: 0.5;
+  opacity: 0.5;
+}
+
+.node {
+  fill: var(--edex-green);
+}
+
+.nodeHot {
+  fill: var(--edex-cyan);
+  filter: drop-shadow(0 0 2px var(--edex-cyan));
+}
+
+.readout {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.readKey {
+  color: var(--edex-dim);
+}
+
+.readVal {
+  color: var(--edex-green);
+  text-shadow: 0 0 4px color-mix(in srgb, var(--edex-green) 60%, transparent);
+}

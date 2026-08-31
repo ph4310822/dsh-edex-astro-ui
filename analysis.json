@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "filename": "images (8).jpeg",
+    "source": "vision",
+    "url": null
+  },
+  "theme": {
+    "background": "#0b1015",
+    "panelTone": "#16222d",
+    "primaryAccent": "#58afc6",
+    "secondaryAccent": "#2e6f8a",
+    "textPrimary": "#d7eaf2",
+    "textSecondary": "#88a6b2",
+    "semanticColors": {
+      "success": "#63d67a",
+      "warn": "#d6a34e",
+      "error": "#d96b6b",
+      "info": "#58afc6"
+    },
+    "glowColor": "#58afc6"
+  },
+  "borderFeatures": {
+    "frame": {
+      "presence": "corner-brackets",
+      "style": "solid",
+      "widthPx": 1,
+      "color": "#2e6f8a",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": "#58afc6",
+        "blurPx": 4,
+        "intensity": "subtle"
+      },
+      "notes": "Outer HUD boundary is a thin electric-blue hairline with corner brackets / partial segments; subtle blue glow"
+    },
+    "cards": {
+      "presence": "corner-brackets",
+      "style": "solid",
+      "widthPx": 1,
+      "color": "#58afc6",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": "#58afc6",
+        "blurPx": 4,
+        "intensity": "subtle"
+      },
+      "notes": "Each panel has a thin electric-blue bracket frame (corner brackets + partial segments); 0px radius; subtle glow; dark navy panel fill"
+    },
+    "dividers": {
+      "presence": "partial-top",
+      "style": "solid",
+      "widthPx": 1,
+      "color": "#2e6f8a",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": null,
+        "blurPx": 0,
+        "intensity": null
+      },
+      "notes": "Thin blue-gray 1px separators; no glow"
+    },
+    "inputs": {
+      "presence": "none",
+      "style": "none",
+      "widthPx": 1,
+      "color": "#58afc6",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": null,
+        "blurPx": 0,
+        "intensity": null
+      },
+      "notes": "Composer inherits the electric-blue hairline language"
+    },
+    "activeIndicators": {
+      "presence": "partial",
+      "style": "solid",
+      "widthPx": 2,
+      "color": "#58afc6",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": "#58afc6",
+        "blurPx": 6,
+        "intensity": "moderate"
+      },
+      "notes": "Active elements highlighted with brighter electric-blue line + moderate glow"
+    }
+  },
+  "layout": {
+    "regions": [
+      { "name": "topBar", "topBar": true, "description": "top nav/status bar with tabs" },
+      { "name": "leftBar", "leftBar": true, "description": "vertical toolbar + mission data" },
+      { "name": "center", "center": true, "description": "star map backdrop with orbit lines" },
+      { "name": "rightBar", "rightBar": true, "description": "Earth hemisphere + planet status cards" },
+      { "name": "bottomBar", "bottomBar": true, "description": "status/time bar + data panels" }
+    ]
+  },
+  "keyElements": [
+    { "type": "earth", "description": "large Earth hemisphere visualization with blue glow", "region": "rightBar" },
+    { "type": "planetCards", "description": "planet status cards: Earth, Moon, Mars, Rhea Moon", "region": "rightBar" },
+    { "type": "orbitMap", "description": "star map with orbit/connection lines and nodes", "region": "center" },
+    { "type": "toolbar", "description": "left vertical button toolbar", "region": "leftBar" }
+  ],
+  "widgets": {
+    "reference": [
+      { "name": "EARTH", "type": "earth", "region": "rightBar", "description": "Earth hemisphere visualization with glow and orbit arcs" },
+      { "name": "PLANET CARDS", "type": "planetCards", "region": "rightBar", "description": "planet status cards: Earth/Moon/Mars/Rhea" },
+      { "name": "ORBIT MAP", "type": "orbitMap", "region": "center", "description": "star map with orbit/connection lines and nodes" }
+    ],
+    "matches": [
+      { "reference": "EARTH", "slot": "globe", "match": "high" },
+      { "reference": "PLANET CARDS", "slot": "processes", "match": "partial" },
+      { "reference": "ORBIT MAP", "slot": "traffic", "match": "partial" }
+    ],
+    "featured": {
+      "reference": "EARTH",
+      "name": "EARTH",
+      "slot": "globe"
+    }
+  }
+}

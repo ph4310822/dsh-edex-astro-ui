@@ -1,0 +1,24 @@
+/* ORBIT MAP widget: dual orbit arcs on a light grid. */
+
+.header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.key {
+  color: var(--edex-green);
+  letter-spacing: 1px;
+  font-size: 9px;
+}
+
+.header span:last-child {
+  color: var(--edex-dim);
+  font-size: 9px;
+}
+
+.chart {
+  width: 100%;
+  height: auto;
+  min-height: 32px;
+}

@@ -1,0 +1,66 @@
+/* PLANET CARDS widget: status cards for Earth/Moon/Mars/Rhea. */
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 3px 5px;
+  border: 1px solid color-mix(in srgb, var(--edex-border) 50%, transparent);
+}
+
+.card.active {
+  border-color: var(--edex-green);
+  box-shadow: 0 0 3px color-mix(in srgb, var(--edex-green) 40%, transparent);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--edex-dim);
+}
+
+.name {
+  color: var(--edex-green);
+  letter-spacing: 1px;
+  font-size: 9px;
+}
+
+.state {
+  margin-left: auto;
+  color: var(--edex-dim);
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.state.on {
+  color: var(--edex-cyan);
+}
+
+.body {
+  display: flex;
+  gap: 4px;
+  margin-top: 1px;
+}
+
+.k {
+  color: var(--edex-dim);
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.v {
+  color: var(--edex-green);
+  font-size: 9px;
+}
