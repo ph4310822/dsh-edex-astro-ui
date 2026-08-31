@@ -1,0 +1,109 @@
+{
+  "url": "http://127.0.0.1:3084/",
+  "errors": [],
+  "environment": {
+    "reducedMotion": false,
+    "shellAnimatedCount": 1
+  },
+  "inventory": [
+    {
+      "desc": "g",
+      "testid": null,
+      "animationName": "RPrU9G_earthSweep",
+      "transitionProperty": "all",
+      "infinite": true,
+      "rotation": true
+    }
+  ],
+  "results": {
+    "anim_1": {
+      "desc": "g",
+      "testid": null,
+      "animationName": "RPrU9G_earthSweep",
+      "transitionProperty": "all",
+      "infinite": true,
+      "rotation": true,
+      "samples": [
+        {
+          "angle": 3.002624933480852,
+          "opacity": "1",
+          "transform": "matrix(0.998627, 0.0523817, -0.0523817, 0.998627, 0, 0)",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1429.9999389648438,
+            "y": 270.99220275878906
+          }
+        },
+        {
+          "angle": 26.22989456106153,
+          "opacity": "1",
+          "transform": "matrix(0.897028, 0.441974, -0.441974, 0.897028, 0, 0)",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1430,
+            "y": 270.99222564697266
+          }
+        },
+        {
+          "angle": 48.7524355559317,
+          "opacity": "1",
+          "transform": "matrix(0.659314, 0.751868, -0.751868, 0.659314, 0, 0)",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1430,
+            "y": 270.99220275878906
+          }
+        },
+        {
+          "angle": 71.25154499143113,
+          "opacity": "1",
+          "transform": "matrix(0.321414, 0.946939, -0.946939, 0.321414, 0, 0)",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1430,
+            "y": 270.99220275878906
+          }
+        },
+        {
+          "angle": 94.50238567552474,
+          "opacity": "1",
+          "transform": "matrix(-0.0785006, 0.996914, -0.996914, -0.0785006, 0, 0)",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1430.0000610351562,
+            "y": 270.9922103881836
+          }
+        },
+        {
+          "angle": 116.9612698571935,
+          "opacity": "1",
+          "transform": "matrix(-0.453388, 0.891313, -0.891313, -0.453388, 0, 0)",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1430,
+            "y": 270.99222564697266
+          }
+        }
+      ],
+      "changed": true,
+      "running": true,
+      "duration": "8s",
+      "iteration": "infinite",
+      "rate": 45.58345796948506,
+      "direction": "clockwise",
+      "rateOk": true,
+      "pivotDrift": 0.0001220703125,
+      "pivotOk": true,
+      "extentOk": true
+    }
+  },
+  "verdict": {
+    "errorsZero": true,
+    "running": true,
+    "rateOk": true,
+    "pivotOk": true,
+    "extentOk": true,
+    "pass": true
+  },
+  "probedAt": "2026-08-31T10:33:32.874Z"
+}

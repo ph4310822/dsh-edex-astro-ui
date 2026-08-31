@@ -42,6 +42,12 @@ export function EarthWidget(_props: RightWidgetHooks) {
             </g>
           ))}
         </g>
+        {/* rotating orbit sweep — a thin arc that sweeps around the Earth
+            (invisible circle makes the bbox symmetric for correct pivot) */}
+        <g className={css.sweep}>
+          <circle cx="50" cy="50" r="42" fill="none" opacity="0" />
+          <path d="M50 8 A42 42 0 0 1 65 10.5" className={css.sweepArc} />
+        </g>
       </svg>
       <div className={css.readout}>
         <span className={css.readKey}>STATUS</span>

@@ -59,6 +59,28 @@
   filter: drop-shadow(0 0 2px var(--edex-cyan));
 }
 
+/* Rotating orbit sweep: a thin electric-blue arc sweeping around the Earth.
+   The group carries a full-radius invisible circle so its bounding box is
+   symmetric about the disc center (50,50) — transform-origin 50% 50% with
+   transform-box: fill-box spins the arc exactly in place. */
+.sweep {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: earthSweep 8s linear infinite;
+}
+
+.sweepArc {
+  fill: none;
+  stroke: var(--edex-green);
+  stroke-width: 0.9;
+  filter: drop-shadow(0 0 3px var(--edex-green));
+}
+
+@keyframes earthSweep {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 .readout {
   position: absolute;
   bottom: 0;
