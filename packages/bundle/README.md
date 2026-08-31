@@ -1,28 +1,29 @@
 # @danielng23/dsh-edex-astro-ui
 
-**DeepSeek Harness eDEX-UI shell plugin** — a terminal-inspired overlay for the
-DSH web GUI. Adds a classic eDEX-UI layout: system telemetry left bar, world-map
-right bar, filesystem browser, and a terminal-styled composer input — all wrapped
-around the original UI.
+**DeepSeek Harness eDEX-UI shell plugin — ASTRO theme** — a terminal-inspired
+overlay for the DSH web GUI themed after the holographic star-map mission-
+control HUD: electric-blue `#58afc6` accent on deep space navy surfaces,
+chamfered corner-bracket card frames, and a rotating Earth orbit sweep.
 
 ![dsh-edex-astro-ui screenshot](screenshot.png)
 
 ## Features
 
-- **Left bar** — system overview panel: CPU, memory, swap, processes, platform
-  info, and thermal/power state, with per-core CPU sparklines
-- **Right bar** — network status + encom-globe world view with endpoint markers
-  and spline links, plus a dual up/down traffic chart with grid
-- **Bottom-left** — filesystem browser: directory listing, file preview, storage
-  bar, with folder/file SVG icons in the theme green
-- **Bottom-right** — file preview pane (text, code, images)
-- **Terminal-styled composer** — flattened input capsule, green block caret, and
-  a `~/<workspace>` path prompt at the left edge of the input area
-- **Workspace-follow** — the dir panel and prompt track the active conversation's
-  workspace; switching sessions navigates both the filesystem browser and the
-  prompt
-- **Green-on-black skin** — token overrides recolour the entire original UI to
-  terminal green, without touching the user's theme preference
+- **Left bar** — system overview + **PLANET CARDS** (Earth/Moon/Mars/Rhea
+  status cards with live CPU readings)
+- **Right bar** — network status, the featured **EARTH** hemisphere widget
+  (grid, orbit arcs, connection nodes, rotating orbit sweep), and an **ORBIT
+  MAP** dual-orbit chart
+- **Bottom-left** — filesystem browser: directory listing, file preview,
+  storage bar, with folder/file SVG icons in the theme electric-blue
+- **Bottom-right** — file preview pane (text, code, images) and a real host
+  terminal
+- **Terminal-styled composer** — flattened input capsule, electric-blue block
+  caret, and a `~/<workspace>` path prompt at the left edge of the input area
+- **Workspace-follow** — the dir panel and prompt track the active
+  conversation's workspace
+- **ASTRO skin** — token overrides recolour the entire original UI to the
+  electric-blue ASTRO palette, without touching the user's theme preference
 
 ## Installation
 
