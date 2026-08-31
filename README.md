@@ -85,3 +85,13 @@ CSS palette against `analysis.json`.
 ## License
 
 MIT
+
+## Development
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the project layout, widget contract,
+and the checks to run before a PR. `scripts/verify-theme.mjs` sanity-checks the
+CSS palette against `analysis.json`:
+
+```sh
+node scripts/verify-theme.mjs
+```
